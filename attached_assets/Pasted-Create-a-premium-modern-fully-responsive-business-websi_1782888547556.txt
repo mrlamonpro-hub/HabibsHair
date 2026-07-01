@@ -1,0 +1,123 @@
+Create a premium, modern, fully responsive business website for a luxury salon.
+
+**Business Details:**
+
+* Business Name: Habibs Hair & Beauty Salon
+* Industry: Hair & Beauty Salon
+* Contact Number: +91 9217769009
+* Address: EXOTICA DREAMVILLE ARCADE, First Floor, Gaur City, Greater Noida West, Taj Highway, Above SBI, Sector 16C, Uttar Pradesh 201318, India
+* Google Rating: ⭐ 5.0/5.0
+* Total Reviews: 191+
+
+**Website Requirements:**
+Design a professional, elegant, and premium-looking website similar to top international salon brands. Use a luxurious color scheme with black, white, gold, and subtle gradient accents. The website must be fully responsive for desktop, tablet, and mobile devices.
+
+### Create the following sections:
+
+#### 1. Hero Section
+
+* Large premium banner image/video of a modern salon.
+* Headline: "Experience Luxury Hair & Beauty Services"
+* Subheadline: "Professional Hair Styling, Beauty Treatments & Premium Salon Experience"
+* CTA buttons:
+
+  * "Book Appointment"
+  * "Call Now"
+
+#### 2. About Us
+
+* Introduce Habibs Hair & Beauty Salon as a premium salon offering professional beauty and hair services.
+* Highlight expert stylists, customer satisfaction, hygiene, and modern equipment.
+
+#### 3. Services Section
+
+Create attractive service cards with icons/images for:
+
+* Hair Cutting & Styling
+* Hair Coloring
+* Hair Spa & Treatments
+* Bridal Makeup
+* Facial & Skin Care
+* Manicure & Pedicure
+* Hair Smoothening & Rebonding
+* Beard Grooming
+* Beauty Packages
+
+#### 4. Why Choose Us
+
+Display features with modern icons:
+
+* 5.0 Star Rating
+* 191+ Happy Customers
+* Professional Experts
+* Premium Products
+* Hygienic Environment
+* Affordable Luxury
+* Modern Equipment
+* Excellent Customer Service
+
+#### 5. Gallery Section
+
+Create a beautiful image gallery showcasing:
+
+* Haircuts
+* Hair Styling
+* Makeup
+* Beauty Treatments
+* Salon Interior
+
+#### 6. Customer Reviews
+
+Create a testimonials carousel displaying:
+
+* Overall Rating: 5.0 ⭐
+* Total Reviews: 191+
+* Include stylish customer review cards.
+
+#### 7. Booking Section
+
+Create an appointment booking form with:
+
+* Full Name
+* Phone Number
+* Service Selection
+* Date
+* Time
+* Message
+* Book Appointment Button
+
+#### 8. Contact Section
+
+Display:
+
+* Phone: +91 9217769009
+* Address: EXOTICA DREAMVILLE ARCADE, First Floor, Gaur City, Greater Noida West, Taj Highway, Above SBI, Sector 16C, Uttar Pradesh 201318
+* Google Maps integration
+* WhatsApp button
+* Call button
+
+#### 9. Footer
+
+Include:
+
+* Business information
+* Quick links
+* Services
+* Contact details
+* Social media icons
+* Copyright notice
+
+### Technical Requirements:
+
+* Use modern HTML5, CSS3, and JavaScript.
+* Add smooth animations and transitions.
+* Use glassmorphism and premium UI effects.
+* Include hover animations.
+* Add SEO-friendly structure and metadata.
+* Optimize for speed and mobile devices.
+* Use professional typography and spacing.
+* Add sticky navigation with smooth scrolling.
+* Include a floating WhatsApp contact button.
+* Create a premium luxury salon experience similar to international salon websites.
+
+Generate the complete website with professional UI/UX design and production-ready code.

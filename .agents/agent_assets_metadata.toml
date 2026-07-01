@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "SW0ooMqGbHBKTuNTlj8Kz"
+uri = "file://artifacts/habibs-salon/public/hero.png"
+type = "image"
+title = "Luxury salon interior"
+
+[[generated]]
+id = "gyny17AH6JnRy3BrcI_XF"
+uri = "file://artifacts/habibs-salon/public/about.png"
+type = "image"
+title = "Stylist at work"
+
+[[generated]]
+id = "Fkei6j6FYSPBHqyWXiWar"
+uri = "file://artifacts/habibs-salon/public/gallery-1.png"
+type = "image"
+title = "Blowout hair"
+
+[[generated]]
+id = "bwiVdER-Kx6Hd80AnTiNb"
+uri = "file://artifacts/habibs-salon/public/gallery-2.png"
+type = "image"
+title = "Hair coloring"
+
+[[generated]]
+id = "L5jM7UUjUpseF1ht_jMiS"
+uri = "file://artifacts/habibs-salon/public/gallery-3.png"
+type = "image"
+title = "Bridal makeup"
+
+[[generated]]
+id = "QI7XMwiWD9vGfUmnzEUsg"
+uri = "file://artifacts/habibs-salon/public/gallery-4.png"
+type = "image"
+title = "Hair spa"
+
+[[generated]]
+id = "72Q2KIhWlylziud6HW6sh"
+uri = "file://artifacts/habibs-salon/public/gallery-5.png"
+type = "image"
+title = "Salon detail"
+
+[[generated]]
+id = "SZtkZJzsEwt_SxTUmkY5G"
+uri = "file://artifacts/habibs-salon/public/gallery-6.png"
+type = "image"
+title = "Facial treatment"
+
+[[generated]]
+id = "FWSqXrG5BP-7M0Y2erDxT"
+uri = "file://artifacts/habibs-salon/public/gallery-7.png"
+type = "image"
+title = "Manicure pediciure"
+
+[[generated]]
+id = "FFwEGzJb33xYEFu0xyzZK"
+uri = "file://artifacts/habibs-salon/public/gallery-8.png"
+type = "image"
+title = "Beard grooming"
